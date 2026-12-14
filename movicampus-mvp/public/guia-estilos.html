@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de estilos · MoviCampus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<style>
+  .muestras { list-style:none; margin:0; padding:0; display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); }
+  .muestra { display:flex; flex-direction:column; gap:2px; }
+  .muestra .color { height:72px; border-radius:12px; border:1px solid var(--gris-niebla); display:flex; align-items:flex-end; padding:8px 12px; font-weight:600; margin-bottom:8px; }
+  .tipos > div { display:grid; grid-template-columns:160px 1fr; gap:16px; align-items:baseline; padding:12px 0; border-bottom:1px solid var(--gris-niebla); }
+  .fila-comp { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .bloque-guia + .bloque-guia { margin-top:48px; }
+</style>
+<header class="encabezado"><div class="contenedor"><a class="marca" href="index.html"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#FFFFFF"/><path d="M9 23c0-7 14-4 14-13" fill="none" stroke="#1E5AA8" stroke-width="3" stroke-linecap="round"/><circle cx="9" cy="23" r="3.5" fill="#163F75"/><circle cx="23" cy="10" r="3.5" fill="#15805A"/></svg>MoviCampus</a><span class="cuerpo-pequeno" style="color:#C8D6EC">Guía de estilos · UI Kit</span></div></header>
+<main><div class="contenedor">
+  <h1>Guía de estilos</h1>
+  <p class="secundario">Colores, tipografía y componentes de MoviCampus. Es la misma hoja de estilos que usan todas las páginas del sitio.</p>
+
+  <section class="bloque-guia superficie"><h2>Colores</h2><ul class="muestras"><li class="muestra"><span class="color" style="background:#1E5AA8;color:#fff">Aa</span><strong>Azul Campus</strong><span class="cuerpo-pequeno secundario">#1E5AA8 · Primario</span></li><li class="muestra"><span class="color" style="background:#163F75;color:#fff">Aa</span><strong>Azul Profundo</strong><span class="cuerpo-pequeno secundario">#163F75 · Primario oscuro</span></li><li class="muestra"><span class="color" style="background:#15805A;color:#fff">Aa</span><strong>Verde Ruta</strong><span class="cuerpo-pequeno secundario">#15805A · Éxito</span></li><li class="muestra"><span class="color" style="background:#F2B233;color:#1C2430">Aa</span><strong>Ámbar Aviso</strong><span class="cuerpo-pequeno secundario">#F2B233 · Advertencia</span></li><li class="muestra"><span class="color" style="background:#C0392B;color:#fff">Aa</span><strong>Rojo Alerta</strong><span class="cuerpo-pequeno secundario">#C0392B · Error</span></li><li class="muestra"><span class="color" style="background:#2E2A6B;color:#fff">Aa</span><strong>Azul Noche</strong><span class="cuerpo-pequeno secundario">#2E2A6B · Nocturna</span></li><li class="muestra"><span class="color" style="background:#1C2430;color:#fff">Aa</span><strong>Grafito</strong><span class="cuerpo-pequeno secundario">#1C2430 · Texto principal</span></li><li class="muestra"><span class="color" style="background:#5B6573;color:#fff">Aa</span><strong>Gris Pizarra</strong><span class="cuerpo-pequeno secundario">#5B6573 · Texto secundario</span></li><li class="muestra"><span class="color" style="background:#8A94A3;color:#1C2430">Aa</span><strong>Gris Medio</strong><span class="cuerpo-pequeno secundario">#8A94A3 · Borde de campo</span></li><li class="muestra"><span class="color" style="background:#E3E7ED;color:#1C2430">Aa</span><strong>Gris Niebla</strong><span class="cuerpo-pequeno secundario">#E3E7ED · Divisor</span></li><li class="muestra"><span class="color" style="background:#F4F6F9;color:#1C2430">Aa</span><strong>Hueso</strong><span class="cuerpo-pequeno secundario">#F4F6F9 · Fondo</span></li><li class="muestra"><span class="color" style="background:#FFFFFF;color:#1C2430">Aa</span><strong>Blanco</strong><span class="cuerpo-pequeno secundario">#FFFFFF · Superficie</span></li></ul></section>
+
+  <section class="bloque-guia superficie tipos"><h2>Tipografía · Inter</h2>
+    <div><span class="cuerpo-pequeno secundario">Título 1 · 28/36 Bold</span><span class="t1" style="margin:0">Encuentra tu ruta</span></div>
+    <div><span class="cuerpo-pequeno secundario">Título 2 · 22/30 SemiBold</span><span class="t2" style="margin:0">Rutas encontradas</span></div>
+    <div><span class="cuerpo-pequeno secundario">Título 3 · 18/26 SemiBold</span><span class="t3">R1 Soacha – Campus Principal</span></div>
+    <div><span class="cuerpo-pequeno secundario">Hora destacada · 24/28 Bold</span><span class="hora">6:10 a. m.</span></div>
+    <div><span class="cuerpo-pequeno secundario">Cuerpo · 16/24 Regular</span><span>Sale desde la esquina norte del parque.</span></div>
+    <div><span class="cuerpo-pequeno secundario">Cuerpo pequeño · 14/20</span><span class="cuerpo-pequeno">3 rutas encontradas, ordenadas por la salida más próxima</span></div>
+    <div style="border:0"><span class="cuerpo-pequeno secundario">Leyenda · 12/16 Medium</span><span class="leyenda">Próxima salida</span></div>
+  </section>
+
+  <section class="bloque-guia superficie pila"><h2>Botones</h2>
+    <div class="fila-comp">
+      <button class="boton boton-primario" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar rutas</button>
+      <button class="boton boton-secundario" type="button">Cambiar búsqueda</button>
+      <button class="boton boton-texto" type="button">Ver todas</button>
+      <button class="boton boton-peligro" type="button">Desactivar</button>
+      <button class="boton boton-primario" type="button" disabled>Deshabilitado</button>
+    </div>
+  </section>
+
+  <section class="bloque-guia superficie pila"><h2>Campos y selección</h2>
+    <div class="buscador" style="padding:0"><div class="campos">
+      <div class="campo"><label for="g1">Correo institucional</label><input class="control" id="g1" placeholder="nombre@universidad.edu.co"></div>
+      <div class="campo error"><label for="g2">Correo institucional (error)</label><input class="control" id="g2" value="laura@gmail.com"><p class="mensaje-error"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>Usa un correo que termine en @universidad.edu.co.</p></div>
+      <div class="campo"><label for="g3">Desde</label><select class="control" id="g3"><option selected>Soacha</option><option>Bosa</option><option>Kennedy</option><option>Usme</option><option>Chía</option><option>Funza</option><option>Campus Principal</option><option>Sede Norte</option></select></div>
+      <fieldset class="chips"><legend>Hora de salida</legend>
+        <label class="chip"><input type="radio" name="g" ><span>Ahora</span></label>
+        <label class="chip"><input type="radio" name="g" checked><span>Mañana</span></label>
+        <label class="chip"><input type="radio" name="g"><span>Tarde</span></label>
+        <label class="chip"><input type="radio" name="g"><span>Noche</span></label>
+      </fieldset>
+    </div></div>
+    <label class="interruptor"><input type="checkbox" checked><span class="pista"></span>Interruptor activo</label>
+  </section>
+
+  <section class="bloque-guia superficie pila"><h2>Insignias y avisos</h2>
+    <div class="fila-comp"><span class="insignia insignia-activa">Activa</span><span class="insignia insignia-inactiva">Inactiva</span><span class="insignia insignia-nocturna"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg> Nocturna</span><span class="insignia insignia-cambio">Cambio de horario</span></div>
+    <div class="aviso aviso-info"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><p><strong>Información</strong>Inicia sesión para guardar esta ruta.</p></div>
+    <div class="aviso aviso-exito"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><p><strong>Éxito</strong>Ruta guardada en favoritos.</p></div>
+    <div class="aviso aviso-advertencia"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><p><strong>Advertencia</strong>Cambio de horario desde el lunes.</p></div>
+    <div class="aviso aviso-error"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg><p><strong>Error</strong>No pudimos guardar los cambios. Intenta de nuevo.</p></div>
+  </section>
+
+  <section class="bloque-guia pila"><h2>Tarjeta de ruta</h2>
+    <ul class="lista-rutas" style="max-width:640px"><li class="ruta">
+  <div class="ruta-hora"><span class="leyenda">Próxima</span><span class="hora">6:10</span><span class="periodo">a. m.</span></div>
+  <div class="ruta-cuerpo">
+    <h3><a href="detalle.html">R1 Soacha – Campus Principal</a></h3>
+    <p class="trayecto">Soacha <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Campus Principal</p>
+    <div class="insignias"><span class="insignia insignia-activa">Activa</span></div>
+  </div>
+  <div class="acciones"><button class="boton boton-texto boton-icono" type="button" data-favorito aria-pressed="false" aria-label="Guardar R1 Soacha – Campus Principal en favoritos"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg></button></div>
+</li><li class="ruta nocturna">
+  <div class="ruta-hora"><span class="leyenda">Próxima</span><span class="hora">9:45</span><span class="periodo">p. m.</span></div>
+  <div class="ruta-cuerpo">
+    <h3><a href="detalle.html">N1 Campus Principal – Soacha</a></h3>
+    <p class="trayecto">Campus Principal <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg> Soacha</p>
+    <div class="insignias"><span class="insignia insignia-nocturna"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg> Nocturna</span><span class="insignia insignia-activa">Activa</span></div>
+  </div>
+  <div class="acciones"><button class="boton boton-texto boton-icono" type="button" data-favorito aria-pressed="false" aria-label="Guardar N1 Campus Principal – Soacha en favoritos"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg></button></div>
+</li></ul>
+  </section>
+</div></main>
+</body>
+</html>

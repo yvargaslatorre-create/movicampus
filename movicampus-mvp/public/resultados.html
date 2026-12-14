@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resultados · MoviCampus</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163F75'/%3E%3Cpath d='M9 23c0-7 14-4 14-13' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="encabezado"></div>
+<main>
+  <div class="contenedor">
+    <a class="volver" href="index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Volver al buscador</a>
+    <h1>Rutas encontradas</h1>
+    <div class="resumen">
+      <dl>
+        <div><dt>Desde</dt><dd id="r-origen"></dd></div>
+        <div><dt>Hacia</dt><dd id="r-destino"></dd></div>
+        <div><dt>Hora de salida</dt><dd id="r-franja"></dd></div>
+      </dl>
+      <a class="boton boton-texto" href="index.html">Cambiar búsqueda</a>
+    </div>
+    <p class="cuerpo-pequeno secundario" id="conteo" aria-live="polite"></p>
+    <ul class="lista-rutas" id="lista-resultados"><li class="cargando">Buscando rutas…</li></ul>
+    <div class="superficie vacio" id="vacio" hidden>
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/></svg>
+      <h2>No hay rutas para esta búsqueda</h2>
+      <p class="secundario" id="vacio-texto">Prueba con otra zona cercana o con otra hora de salida.</p>
+      <a class="boton boton-primario" href="index.html">Cambiar filtros</a>
+    </div>
+  </div>
+</main>
+<script src="js/comun.js"></script>
+<script src="js/resultados.js"></script>
+</body>
+</html>

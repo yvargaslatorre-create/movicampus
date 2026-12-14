@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rutas y horarios · MoviCampus</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163F75'/%3E%3Cpath d='M9 23c0-7 14-4 14-13' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="encabezado"></div>
+<main>
+  <div class="contenedor pila">
+    <div class="encabezado-seccion" style="margin:0">
+      <div><h1 style="margin:0">Rutas y horarios</h1><p class="secundario" style="margin:0" id="conteo"></p></div>
+      <a class="boton boton-primario" href="admin-ruta.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Nueva ruta</a>
+    </div>
+    <div class="campo" style="max-width:420px">
+      <label for="buscar-ruta">Buscar ruta</label>
+      <input class="control" id="buscar-ruta" type="search" placeholder="Nombre, código o zona" autocomplete="off">
+    </div>
+    <div class="tabla-envoltura">
+      <table class="tabla">
+        <caption class="sr-only">Rutas registradas</caption>
+        <thead><tr><th scope="col">Ruta</th><th scope="col">Origen</th><th scope="col">Destino</th><th scope="col">Salidas L–V</th><th scope="col">Estado</th><th scope="col"><span class="sr-only">Acciones</span></th></tr></thead>
+        <tbody id="filas"><tr><td colspan="6" class="vacio-celda">Cargando rutas…</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<script src="js/comun.js"></script>
+<script src="js/admin-rutas.js"></script>
+</body>
+</html>

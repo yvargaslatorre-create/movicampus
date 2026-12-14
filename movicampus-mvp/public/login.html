@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iniciar sesión · MoviCampus</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163F75'/%3E%3Cpath d='M9 23c0-7 14-4 14-13' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="auth">
+  <aside class="auth-lado">
+    <a class="marca" href="index.html"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#FFFFFF"/><path d="M9 23c0-7 14-4 14-13" fill="none" stroke="#1E5AA8" stroke-width="3" stroke-linecap="round"/><circle cx="9" cy="23" r="3.5" fill="#163F75"/><circle cx="23" cy="10" r="3.5" fill="#15805A"/></svg>MoviCampus</a>
+    <div>
+      <p class="frase">Sal a tiempo hacia el campus y de regreso a casa.</p>
+      <p class="frase-sub">Rutas, paradas y horarios de la comunidad universitaria en un solo lugar.</p>
+    </div>
+    <p class="cuerpo-pequeno" style="color:#C8D6EC;margin:0">Proyecto académico · Análisis y Diseño de Sistemas</p>
+  </aside>
+  <main class="auth-form">
+    <div class="caja">
+      <a class="marca marca-movil" href="index.html"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#163F75"/><path d="M9 23c0-7 14-4 14-13" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><circle cx="9" cy="23" r="3.5" fill="#F2B233"/><circle cx="23" cy="10" r="3.5" fill="#FFFFFF"/></svg>MoviCampus</a>
+      <h1>Inicia sesión</h1>
+      <p class="secundario">Usa tu correo institucional para guardar tus rutas favoritas.</p>
+      <div id="mensaje" class="mensaje-form" aria-live="polite"></div>
+      <form id="form-sesion" class="form-pila" novalidate>
+        <div class="campo">
+          <label for="correo">Correo institucional</label>
+          <input class="control" id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@universidad.edu.co" required>
+        </div>
+        <div class="campo campo-clave">
+          <label for="clave">Contraseña</label>
+          <input class="control" id="clave" name="clave" type="password" autocomplete="current-password" required>
+          <button class="ver" type="button" data-ver-clave="clave" aria-label="Mostrar contraseña"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+        </div>
+        <button class="boton boton-primario boton-bloque" type="submit">Ingresar</button>
+      </form>
+      <p class="cuerpo-pequeno" style="margin-top:16px">¿No tienes cuenta? <a href="registro.html" id="enlace-registro">Regístrate</a></p>
+      <div class="separador">o</div>
+      <a class="boton boton-secundario boton-bloque" href="index.html">Consultar rutas sin cuenta</a>
+    </div>
+  </main>
+</div>
+<script src="js/comun.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

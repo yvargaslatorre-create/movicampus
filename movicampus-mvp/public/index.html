@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio · MoviCampus</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163F75'/%3E%3Cpath d='M9 23c0-7 14-4 14-13' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="encabezado"></div>
+<main>
+  <div class="contenedor">
+    <div class="saludo">
+      <h1 id="saludo">Encuentra tu ruta</h1>
+      <p class="secundario" style="margin:0">¿Hacia dónde vas hoy?</p>
+    </div>
+    <div class="rejilla-2">
+      <div class="pila">
+        <form id="buscador" class="superficie buscador" action="resultados.html" method="get" aria-labelledby="titulo-buscar" novalidate>
+          <h2 id="titulo-buscar">Buscar rutas</h2>
+          <div id="mensaje-buscar" aria-live="polite"></div>
+          <div class="campos">
+            <div class="campo"><label for="origen">Desde</label><select class="control" id="origen" name="origen" required></select></div>
+            <div class="campo"><label for="destino">Hacia</label><select class="control" id="destino" name="destino" required></select></div>
+          </div>
+          <fieldset class="chips" style="margin-top:16px">
+            <legend>Hora de salida</legend>
+            <label class="chip"><input type="radio" name="franja" value="Ahora"><span>Ahora</span></label>
+            <label class="chip"><input type="radio" name="franja" value="Mañana"><span>Mañana</span></label>
+            <label class="chip"><input type="radio" name="franja" value="Tarde"><span>Tarde</span></label>
+            <label class="chip"><input type="radio" name="franja" value="Noche"><span>Noche</span></label>
+          </fieldset>
+          <button class="boton boton-primario boton-bloque" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar rutas</button>
+        </form>
+        <section id="seccion-favoritos" aria-labelledby="titulo-favs" hidden>
+          <div class="encabezado-seccion"><h2 id="titulo-favs">Tus rutas favoritas</h2><a href="favoritos.html" class="cuerpo-pequeno">Ver todas</a></div>
+          <ul class="lista-rutas" id="lista-favoritos"></ul>
+        </section>
+      </div>
+      <aside class="pila">
+        <div id="avisos" class="pila"></div>
+        <section class="superficie" aria-labelledby="titulo-noche">
+          <h2 id="titulo-noche" class="t3" style="margin-bottom:4px">Regreso en la noche</h2>
+          <p class="cuerpo-pequeno secundario">Últimas salidas desde el campus.</p>
+          <div id="nocturnas"><p class="cargando">Cargando salidas…</p></div>
+        </section>
+      </aside>
+    </div>
+  </div>
+</main>
+<script src="js/comun.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>
